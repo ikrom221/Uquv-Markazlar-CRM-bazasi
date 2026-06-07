@@ -1,0 +1,6 @@
+{
+  "name": "O'quv Markazi CRM SaaS",
+  "description": "Multi-Tenant O'quv Markazlari uchun to'liq CRM boshqaruv tizimi va ma'lumotlar bazasi arxitekturasi",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
